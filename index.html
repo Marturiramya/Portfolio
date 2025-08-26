@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marturi Ramya | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+    body { background: #f7f9fc; color: #333; }
+    a { text-decoration: none; color: inherit; }
+    h2 { font-size: 2rem; margin-bottom: 20px; color: #2c3e50; }
+
+    /* Header */
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 60px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky; top: 0; z-index: 1000;
+    }
+    header h1 { font-size: 1.5rem; color: #2980b9; }
+    nav a { margin: 0 15px; font-weight: bold; color: #333; }
+    nav a:hover { color: #2980b9; }
+
+    /* Hero */
+    .hero {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 60px; background: #fff; flex-wrap: wrap;
+    }
+    .hero img { width: 350px; border-radius: 50%; border: 8px solid #2980b9; }
+    .hero-content { max-width: 600px; }
+    .hero h2 { font-size: 2.4rem; margin-bottom: 10px; }
+    .hero p { margin-bottom: 20px; font-size: 1.1rem; color: #555; }
+    .btn { display: inline-block; padding: 12px 20px; margin: 5px;
+           background: #2980b9; color: #fff; border-radius: 6px; font-weight: bold; }
+    .btn:hover { background: #1f6693; }
+
+    /* Section Wrapper */
+    .about, .skills, .projects, .education, .certifications, .softskills, .contact {
+      padding: 60px; background: #fff; margin: 30px auto; max-width: 1100px; border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    }
+    .about p { max-width: 900px; margin: auto; font-size: 1.1rem; color: #555; }
+
+    /* Skills */
+    .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px; margin-top: 20px;
+    }
+    .skill-card {
+      background: #f1f5fb; padding: 20px; border-radius: 10px;
+      font-weight: bold; text-align: center; transition: 0.3s;
+    }
+    .skill-card:hover { background: #2980b9; color: #fff; }
+
+    /* Projects */
+    .projects-grid {
+      display: flex; flex-wrap: wrap; gap: 25px; justify-content: center;
+    }
+    .project-card {
+      background: #f9fbfe; border-radius: 12px; width: 300px; padding: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: 0.3s;
+    }
+    .project-card:hover { transform: translateY(-6px); }
+    .project-card h3 { margin-bottom: 10px; }
+    .project-card p { font-size: 0.95rem; color: #555; margin-bottom: 15px; }
+
+    /* Lists */
+    ul { list-style: none; padding: 0; }
+    ul li { margin: 8px 0; font-size: 1.05rem; color: #444; }
+
+    /* Contact */
+    .contact p { font-size: 1.1rem; margin: 8px 0; }
+    .contact a { color: #2980b9; font-weight: bold; }
+
+    /* Footer */
+    footer { background: #2c3e50; color: #fff; text-align: center; padding: 20px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Ramya</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h2>Hi, I'm <span style="color:#2980b9;">Marturi Ramya</span></h2>
+    <p>Frontend Developer | MERN Stack | Problem Solver</p>
+    <a href="ramya123.pdf" class="btn" download>Download CV</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+  <img src="WhatsApp Image 2025-08-26 at 15.10.41_19ca7a3d.jpg" alt="Ramya Profile">
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science undergraduate at Malla Reddy University (2026) with a CGPA of 79.9%.  
+    I have hands-on experience in frontend and full-stack development using the MERN stack, 
+    and I am passionate about solving real-world problems with clean and efficient code.
+  </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="skills">
+  <h2>My Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">React.js</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">MongoDB</div>
+    <div class="skill-card">Python</div>
+    <div class="skill-card">Java</div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Hospital Management System</h3>
+      <p>MERN stack project to manage hospital operations effectively with user-centered design.</p>
+      <a href="https://github.com/Marturiramya" class="btn" target="_blank">View on GitHub</a>
+    </div>
+    <div class="project-card">
+      <h3>Petrol Alert App</h3>
+      <p>Python + MySQL app to alert users for low fuel and manage payments.</p>
+      <a href="https://github.com/Marturiramya" class="btn" target="_blank">View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="education">
+  <h2>Education</h2>
+  <ul>
+    <li><strong>Malla Reddy University</strong> – B.Tech in CSE (2026) | CGPA: 79.9%</li>
+    <li><strong>Narayana Junior College</strong> – MPC | 75.2%</li>
+    <li><strong>Sri Sai Chaitanya</strong> – SSC | Completed</li>
+  </ul>
+</section>
+
+<!-- Certifications -->
+<section id="certifications" class="certifications">
+  <h2>Certifications</h2>
+  <ul>
+    <li>Python Programming – Coursera</li>
+    <li>Introduction to Java – Coursera</li>
+    <li>Python Basics Structure – Coursera</li>
+    <li>Introduction to Relational Databases – Coursera</li>
+    <li>Virtual Intenship - Accenture </li>
+     <li>Virtual Intenship - Deloitee</li>
+  </ul>
+</section>
+
+<!-- Soft Skills -->
+<section id="softskills" class="softskills">
+  <h2>Soft Skills</h2>
+  <ul>
+    <li>Problem Solving</li>
+    <li>Critical Thinking</li>
+    <li>Time Management</li>
+    <li>Active Listening</li>
+  </ul>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:marturiramya258@gmail.com">marturiramya258@gmail.com</a></p>
+  <p>Phone: 9666051356</p>
+  <p>LinkedIn: <a href="http://linkedin.com/in/ramya-marturi" target="_blank">linkedin.com/in/ramya-marturi</a></p>
+  <p>GitHub: <a href="https://github.com/Marturiramya" target="_blank">github.com/Marturiramya</a></p>
+</section>
+
+<footer>
+  <p>© 2025 Marturi Ramya | Frontend Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
